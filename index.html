@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Julia Fernandes | Portfólio Tecnológico</title>
+    <!-- Font Awesome 6 (Ícones modernos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- AOS Library (Animações ao Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Estilos locais -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader-wrapper" id="loader">
+    <div class="loader">
+        <h1>Julia Fernandes</h1>
+        <i class="fas fa-microchip"></i>
+        <p style="color:cyan;">Carregando universo digital...</p>
+    </div>
+</div>
+
+<div class="custom-cursor"></div>
+<div class="cursor-dot"></div>
+
+<div id="particles-js"></div>
+<div class="bg-overlay"></div>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">&lt;Julia Fernandes/&gt;</div>
+        <div class="mobile-menu" id="mobileMenuBtn"><i class="fas fa-bars"></i></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre-mim">Sobre Mim</a></li>
+            <li><a href="#contatos">Contato</a></li>
+            <li><a href="#objetivo">Objetivo</a></li>
+            <li><a href="#escolaridade">Escolaridade</a></li>
+            <li><a href="#certificados">Certificados</a></li>
+            <li><a href="#certificados-variados">Cert. Variados</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+        </ul>
+        <div class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></div>
+    </div>
+</nav>
+
+<main class="container">
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="hero" data-aos="fade-up">
+            <div class="hero-left">
+                <h1 id="typed-name"></h1>
+                <h2><i class="fas fa-code"></i> <span id="typed-subtitle"></span></h2>
+                <p style="margin: 20px 0; font-size: 1.2rem;">Estudante do ensino médio técnico, focado em aprendizado, desenvolvimento e crescimento profissional na área da tecnologia.</p>
+                <div>
+                    <button class="btn-neon" id="contactBtn"><i class="fas fa-envelope"></i> Entrar em contato</button>
+                    <button class="btn-neon" id="downloadCV"><i class="fas fa-download"></i> Baixar currículo</button>
+                    
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="profile-img-container">
+                    <div class="background-square"></div>
+                    <div class="background-square"></div>
+                    <div class="background-square"></div>
+                    <div class="background-square"></div>
+                    <div class="background-square"></div>
+                    <div class="background-square"></div>
+                    <div class="profile-img">
+                        <img src="fotoju.jpg" alt="Foto de Perfil" class="profile-photo">
+                        <div class="particles-container">
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="sobre-mim" data-aos="fade-up">
+        <h2 class="section-title"><i class="fas fa-user"></i> Sobre Mim</h2>
+        <div class="about-content">
+            <p>Estudante do ensino médio técnico, busco minha primeira oportunidade profissional com foco em aprendizado, desenvolvimento e crescimento. Tenho interesse em adquirir experiência e estou sempre buscando evoluir e me superar. Quero contribuir com a empresa através dos meus conhecimentos, dedicação e vontade de aprender, estando sempre em busca de melhorias e evolução profissional constante. Além disso, estou sempre realizando cursos para aprimorar minhas habilidades e me manter atualizado na área de tecnologia.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contatos -->
+    <section id="contatos" data-aos="fade-right">
+        <h2 class="section-title"><i class="fas fa-address-card"></i> Contatos</h2>
+        <div class="contacts-grid">
+            <div class="contact-card" data-contact="email"><i class="fas fa-envelope"></i><h3>Email</h3><p>juliafernandes@techstudent.com</p><button class="btn-neon small" id="emailBtn">Enviar e-mail</button></div>
+            <div class="contact-card" data-contact="whatsapp"><i class="fab fa-whatsapp"></i><h3>WhatsApp</h3><p>+55 (11) 91234-5678</p><button class="btn-neon small" id="whatsBtn">Conversar</button></div>
+            <div class="contact-card"><i class="fab fa-linkedin"></i><h3>LinkedIn</h3><p>/in/juliafernandes</p><button class="btn-neon small" id="linkedinBtn">Acessar</button></div>
+            <div class="contact-card"><i class="fab fa-github"></i><h3>GitHub</h3><p>/juliafernandes-dev</p><button class="btn-neon small" id="githubBtn">Repositórios</button></div>
+            <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h3>Localização</h3><p>São Paulo - SP, 08502-410</p></div>
+        </div>
+    </section>
+
+    <!-- Objetivo -->
+    <section id="objetivo" data-aos="zoom-in">
+        <h2 class="section-title"><i class="fas fa-bullseye"></i> Objetivo Profissional</h2>
+        <div class="card" style="font-size: 1.2rem; padding: 30px;">Estudante do ensino médio técnico, busco minha primeira oportunidade profissional na área de tecnologia. Tenho interesse em atuar em um ambiente que estimule meu desenvolvimento e aprendizado contínuo, contribuindo de forma proativa enquanto amplio minhas competências e experiência prática. Tenho comprometimento com evolução constante e facilidade para adaptação a novos desafios.</div>
+    </section>
+
+    <!-- Escolaridade timeline -->
+    <section id="escolaridade" data-aos="fade-left">
+        <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Escolaridade</h2>
+        <div class="timeline-item"><h3>Técnico em Desenvolvimento de Sistemas — SESI SENAI</h3><p>2025 - 2027</p></div>
+        <div class="timeline-item"><h3>Ensino Fundamental Completo</h3></div>
+        <div class="timeline-item"><h3>Ensino Médio Técnico (Integrado)</h3></div>
+    </section>
+
+    <!-- Certificados -->
+    <section id="certificados" data-aos="fade-up">
+        <h2 class="section-title"><i class="fas fa-certificate"></i> Certificados Tech</h2>
+        <div class="cert-grid">
+            <div class="cert-card" data-cert="logica-programacao">
+                <i class="fas fa-code"></i>
+                <h3>Competência Transversal - Lógica de Programação</h3>
+            </div>
+            <div class="cert-card" data-cert="ia-fundamentos">
+                <i class="fas fa-brain"></i>
+                <h3>FluêncIA - Fundamentos da Inteligência Artificial</h3>
+            </div>
+            <div class="cert-card" data-cert="etica-ia">
+                <i class="fas fa-balance-scale"></i>
+                <h3>Ética na Inteligência Artificial</h3>
+            </div>
+            <div class="cert-card" data-cert="seguranca-cibernetica">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Por dentro da Segurança Cibernética</h3>
+            </div>
+            <div class="cert-card" data-cert="projetos-ti">
+                <i class="fas fa-project-diagram"></i>
+                <h3>Projetos de Sistemas de TI</h3>
+            </div>
+            <div class="cert-card" data-cert="power-bi">
+                <i class="fas fa-chart-line"></i>
+                <h3>Introdução à Análise de Dados - Microsoft Power BI</h3>
+            </div>
+            <div class="cert-card" data-cert="informatica-basica">
+                <i class="fas fa-laptop"></i>
+                <h3>Informática básica</h3>
+            </div>
+            <div class="cert-card" data-cert="javascript-essentials">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript Essentials 1</h3>
+            </div>
+            <div class="cert-card" data-cert="operating-systems">
+                <i class="fab fa-linux"></i>
+                <h3>Operating Systems Basics</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificados Variados -->
+    <section id="certificados-variados" data-aos="fade-up">
+        <h2 class="section-title"><i class="fas fa-award"></i> Certificados Variados</h2>
+        <div class="cert-grid">
+            <div class="cert-card" data-cert="lideranca">
+                <i class="fas fa-user-tie"></i>
+                <h3>Liderança e Gestão de Equipes</h3>
+            </div>
+            <div class="cert-card" data-cert="sustentabilidade">
+                <i class="fas fa-leaf"></i>
+                <h3>Sustentabilidade e Meio Ambiente</h3>
+            </div>
+            <div class="cert-card" data-cert="marketing-digital">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Marketing Pessoal</h3>
+            </div>
+            <div class="cert-card" data-cert="oratoria">
+                <i class="fas fa-microphone"></i>
+                <h3>Comunicação e Oratória</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades técnicas com barras -->
+    <section id="habilidades" data-aos="flip-up">
+        <h2 class="section-title"><i class="fas fa-cogs"></i> Habilidades Técnicas</h2>
+        <div class="skills-grid">
+            <div class="skill-card">Lógica de programação e JavaScript<div class="skill-bar"><div class="skill-progress" data-skill="85"></div></div></div>
+            <div class="skill-card">Inteligência Artificial<div class="skill-bar"><div class="skill-progress" data-skill="70"></div></div></div>
+            <div class="skill-card">Segurança Cibernética<div class="skill-bar"><div class="skill-progress" data-skill="75"></div></div></div>
+            <div class="skill-card">Windows e Linux<div class="skill-bar"><div class="skill-progress" data-skill="80"></div></div></div>
+            <div class="skill-card">Pacote Office<div class="skill-bar"><div class="skill-progress" data-skill="90"></div></div></div>
+            <div class="skill-card">Power BI<div class="skill-bar"><div class="skill-progress" data-skill="72"></div></div></div>
+            <div class="skill-card">Resolução de problemas<div class="skill-bar"><div class="skill-progress" data-skill="88"></div></div></div>
+            <div class="skill-card">Criatividade<div class="skill-bar"><div class="skill-progress" data-skill="92"></div></div></div>
+            <div class="skill-card">Aprendizado contínuo<div class="skill-bar"><div class="skill-progress" data-skill="98"></div></div></div>
+        </div>
+    </section>
+
+    <!-- Projetos e Experiências -->
+    <section id="projetos" data-aos="fade-right">
+        <h2 class="section-title"><i class="fas fa-rocket"></i> Experiências acadêmicas</h2>
+        <div class="projects-grid">
+            <div class="project-card"><i class="fas fa-users"></i><h3>Participação em projetos de criação de empresa</h3><p>Simulação empresarial e plano de negócios.</p></div>
+            <div class="project-card"><i class="fas fa-trophy"></i><h3>Competições e torneios escolares</h3><p> com premiações.</p></div>
+            <div class="project-card"><i class="fas fa-star"></i><h3>Olimpíada Brasileira de Astronomia (OBA)</h3><p>.</p></div>
+            <div class="project-card"><i class="fas fa-hand-sparkles"></i><h3>Comitê escolar e temas sociais</h3><p>Liderança estudantil e projetos sociais.</p></div>
+        </div>
+    </section>
+
+    <!-- Socioemocionais -->
+    <section id="socioemocionais" data-aos="fade-up">
+        <h2 class="section-title"><i class="fas fa-heart"></i> Habilidades Socioemocionais</h2>
+        <div class="socio-grid skills-grid">
+            <div class="skill-card"><i class="fas fa-users"></i> Trabalho em equipe</div><div class="skill-card"><i class="fas fa-comment-dots"></i> Comunicação</div>
+            <div class="skill-card"><i class="fas fa-tasks"></i> Organização</div><div class="skill-card"><i class="fas fa-bolt"></i> Proatividade</div>
+            <div class="skill-card"><i class="fas fa-lightbulb"></i> Criatividade</div><div class="skill-card"><i class="fas fa-microphone-alt"></i> Oratória</div>
+            <div class="skill-card"><i class="fas fa-chalkboard-user"></i> Marketing pessoal</div>
+        </div>
+    </section>
+
+    <!-- Ferramentas -->
+    <section id="ferramentas" data-aos="zoom-in">
+        <h2 class="section-title"><i class="fas fa-toolbox"></i> Ferramentas</h2>
+        <div class="tools-grid skills-grid">
+            <div class="skill-card"><i class="fab fa-microsoft"></i> Microsoft Word</div>
+            <div class="skill-card"><i class="fas fa-table"></i> Excel</div>
+            <div class="skill-card"><i class="fas fa-chart-simple"></i> PowerPoint</div>
+        </div>
+    </section>
+    <footer>© 2025 Julia Fernandes • Portfólio Tecnológico | Efeito Neon Dinâmico</footer>
+</main>
+
+<!-- Modal para Certificados -->
+<div id="certModal" class="cert-modal">
+    <div class="cert-modal-content">
+        <span class="cert-modal-close">&times;</span>
+        <div class="cert-modal-nav">
+            <button class="cert-nav-btn" id="prevCert">&larr;</button>
+            <iframe id="certPdf" src="" class="cert-modal-pdf" style="display: none;"></iframe>
+            <img id="certImage" src="" alt="Certificado" class="cert-modal-img">
+            <button class="cert-nav-btn" id="nextCert">&rarr;</button>
+        </div>
+        <h3 id="certTitle" class="cert-modal-title"></h3>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js" defer></script>
+</body>
+</html>
